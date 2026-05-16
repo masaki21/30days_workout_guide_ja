@@ -65,8 +65,7 @@ export default function Week2Page() {
                 <span className="font-bold">休憩目安:</span> {day.rest}
               </div>
             )}
-
-            <ProgressButtons dayNum={day.day} />
+            {day.exercises.length > 0 && <ProgressButtons dayNum={day.day} />}
           </div>
         ))}
       </div>

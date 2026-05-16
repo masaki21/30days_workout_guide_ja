@@ -28,7 +28,10 @@ export default function ExerciseGuidePage() {
     <GuideShell>
       <div className="mb-6">
         <h2 className="text-2xl font-extrabold text-slate-800 mb-2">エクササイズガイド</h2>
-        <p className="text-sm text-slate-600">各種目の正しい動きと、初心者が意識すべきポイント（ワンポイントアドバイス）をまとめました。</p>
+        <p className="text-sm text-slate-600">
+          各種目の正しい動きと、初心者が意識すべきポイント（ワンポイントアドバイス）をまとめました。<br/>
+          <span className="text-blue-600 font-medium mt-1 inline-block">※GIF画像が見にくい場合は、スマホの画面を拡大（ピンチアウト）してご覧ください。</span>
+        </p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

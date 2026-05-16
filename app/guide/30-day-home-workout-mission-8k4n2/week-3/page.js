@@ -66,7 +66,7 @@ export default function Week3Page() {
               </div>
             )}
 
-            <ProgressButtons dayNum={day.day} />
+            {day.exercises.length > 0 && <ProgressButtons dayNum={day.day} />}
           </div>
         ))}
       </div>

@@ -67,7 +67,7 @@ export default function Week1Page() {
             )}
 
             {/* Client Component for localStorage progress tracking */}
-            <ProgressButtons dayNum={day.day} />
+            {day.exercises.length > 0 && <ProgressButtons dayNum={day.day} />}
           </div>
         ))}
       </div>
