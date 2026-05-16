@@ -277,9 +277,18 @@ export default function LandingPage() {
 
       {/* Footer */}
       <footer className="bg-slate-950 text-slate-500 py-12 px-6 text-center text-sm font-medium">
-        <div className="max-w-2xl mx-auto mb-8 text-xs text-slate-400 text-left bg-slate-900/50 p-4 rounded-lg border border-slate-800">
-          <p className="font-bold mb-1 text-slate-300">【返品・返金について】</p>
-          <p className="leading-relaxed">デジタルコンテンツという商品の性質上、購入後のキャンセル・返品・返金には一切応じられません。あらかじめご了承ください。</p>
+        <div className="max-w-2xl mx-auto mb-8 text-xs text-slate-400 text-left bg-slate-900/50 p-4 rounded-lg border border-slate-800 space-y-4">
+          <div>
+            <p className="font-bold mb-1 text-slate-300">【返品・返金について】</p>
+            <p className="leading-relaxed">デジタルコンテンツという商品の性質上、購入後のキャンセル・返品・返金には一切応じられません。あらかじめご了承ください。</p>
+          </div>
+          <div className="pt-4 border-t border-slate-800/50">
+            <p className="font-bold mb-1 text-slate-300">【カスタマーサポート】</p>
+            <p className="leading-relaxed">
+              ご購入後のシステムトラブルやパスワードの紛失等でお困りの場合は、以下のメールアドレスまで「決済時のお名前」を添えてご連絡ください。<br/>
+              ✉️ <a href="mailto:masaki.omae420@gmail.com" className="text-blue-400 hover:text-blue-300 hover:underline transition-colors">masaki.omae420@gmail.com</a>
+            </p>
+          </div>
         </div>
         <p>© {new Date().getFullYear()} 30-Day Home Workout Guide. All rights reserved.</p>
       </footer>
