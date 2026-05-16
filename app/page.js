@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export const metadata = {
   title: "30日間自宅筋トレガイド | 迷わず習慣化する究極のプログラム",
-  description: "「何回やればいい？」「休憩時間は？」もう迷いません。1日10分、完全指定のメニューに従うだけで30日後には新しい自分に。",
+  description: "「何回やればいい？」「休憩時間は？」もう迷いません。1日20分、完全指定のメニューに従うだけで30日後には新しい自分に。",
 };
 
 export default function LandingPage() {
@@ -39,7 +39,7 @@ export default function LandingPage() {
             自宅トレ専用・買い切りガイド
           </div>
           <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
-            1日10分、自宅がジムになる。<br/>
+            1日20分、自宅がジムになる。<br/>
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-emerald-400">
               30日間でカラダと習慣を変える。
             </span>
@@ -276,7 +276,11 @@ export default function LandingPage() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-slate-950 text-slate-500 py-12 text-center text-sm font-medium">
+      <footer className="bg-slate-950 text-slate-500 py-12 px-6 text-center text-sm font-medium">
+        <div className="max-w-2xl mx-auto mb-8 text-xs text-slate-400 text-left bg-slate-900/50 p-4 rounded-lg border border-slate-800">
+          <p className="font-bold mb-1 text-slate-300">【返品・返金について】</p>
+          <p className="leading-relaxed">デジタルコンテンツという商品の性質上、購入後のキャンセル・返品・返金には一切応じられません。あらかじめご了承ください。</p>
+        </div>
         <p>© {new Date().getFullYear()} 30-Day Home Workout Guide. All rights reserved.</p>
       </footer>
     </div>
